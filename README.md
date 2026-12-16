@@ -1,66 +1,87 @@
-# Harsh Kumar
+<img src="https://raw.githubusercontent.com/Harsh-ryUk/Harsh-ryUk/main/assets/profile-wave.svg" width="100%" alt="Harsh Kumar · Mathematics &amp; Computing · IIT (ISM) Dhanbad">
 
-**AI research · ML engineering · Forward-deployed engineering (FDE)**
+<p align="center">
+  <strong>AI research · ML engineering · Forward-deployed engineering (FDE)</strong>
+</p>
 
-Mathematics & Computing · IIT (ISM) Dhanbad
+I build AI systems from the first benchmark to the operator dashboard. I test models on held-out data and measure how software behaves under load.
 
-I build AI systems from evaluation to deployment. My work spans agentic incident response, computer vision, and low-latency systems, with reproducible benchmarks and demos people can run.
-
-[Selected work](#selected-work) · [Skills](#skills) · [More projects](#more-projects)
-
----
+<p align="center">
+  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#more-projects">More projects</a>
+</p>
 
 ## Selected work
 
 ### 🛰️ [ORBIT](https://github.com/Harsh-ryUk/orbit) · AI incident response
 
-**80% → 95% first-pass root-cause accuracy** on 100 previously unrun simulator faults. Verified recoveries improved from **45/68 to 54/68** among fixable cases, with zero wrong, unauthorized, or duplicate actions across 54 dispatches in the updated simulator run.
+ORBIT investigates service incidents, asks for approval before risky repairs, and checks telemetry for recovery.
 
-Correlates logs, metrics, and traces, routes risky actions through human approval, and verifies recovery from telemetry.
+<p align="center">
+  <a href="https://github.com/Harsh-ryUk/orbit/blob/main/docs/screenshots/auth-viewer.jpg"><img src="https://raw.githubusercontent.com/Harsh-ryUk/orbit/main/docs/screenshots/auth-viewer.jpg" width="210" alt="ORBIT incident dashboard showing a rollback awaiting human approval"></a>
+</p>
 
-<a href="https://github.com/Harsh-ryUk/orbit/blob/main/docs/screenshots/auth-viewer.jpg"><img src="https://raw.githubusercontent.com/Harsh-ryUk/orbit/main/docs/screenshots/auth-viewer.jpg" width="210" alt="ORBIT incident dashboard showing a rollback awaiting human approval"></a>
+> **80% → 95%** first-pass root-cause accuracy on 100 simulated faults. Verified recoveries rose from **45/68 to 54/68**, with zero wrong, unauthorized, or duplicate actions in 54 dispatches.
 
-[Benchmark and replay instructions](https://github.com/Harsh-ryUk/orbit/blob/main/evaluation/reports/rca_transient_20261209/report.md) · [Dashboard](https://github.com/Harsh-ryUk/orbit#dashboard-nextjs)
+[Benchmark & replay](https://github.com/Harsh-ryUk/orbit/blob/main/evaluation/reports/rca_transient_20261209/report.md) · [Dashboard](https://github.com/Harsh-ryUk/orbit#dashboard-nextjs)
 
-### 🛣️ [RoadSense India](https://github.com/Harsh-ryUk/RoadSense-India) · Applied computer vision
-
-**79.87% → 92.26% drivable-area IoU** on all 204 official IDD Lite validation images after fine-tuning SegFormer-B0. A separate Colab T4 video benchmark with an earlier checkpoint improved from **6.95 to 11.05 FPS** and reduced p95 latency from **207.14 to 132.35 ms**.
-
-Combines road-user detection, drivable-area segmentation, and tracking in a video workbench for Indian road scenes.
-
-<a href="https://github.com/Harsh-ryUk/RoadSense-India/blob/main/assets/demo/preview.jpg"><img src="https://raw.githubusercontent.com/Harsh-ryUk/RoadSense-India/main/assets/demo/preview.jpg" width="320" alt="RoadSense India demo showing drivable-area segmentation and tracked road users"></a>
-
-[Recorded demo](https://github.com/Harsh-ryUk/RoadSense-India#see-it-in-action) · [Segmentation evidence](https://github.com/Harsh-ryUk/RoadSense-India/tree/main/benchmarks/idd_lite_finetuned_20261004) · [Video benchmark](https://github.com/Harsh-ryUk/RoadSense-India/tree/main/benchmarks/colab_t4_video_20261001)
-
-### 📈 [OptiTrade](https://github.com/Harsh-ryUk/OptiTrade-Engine) · Low-latency systems
-
-**25.33 → 10.29 µs p99 (−59.4%)** for local Coinbase batch parsing and order-book updates on Apple M5. A separate warm replay processed a **268.7 million-message** Nasdaq ITCH trading day at **13.79 million messages/s**, with zero capacity refusals or depth overflows for supported updates.
-
-A C++20 engine for full-depth order books, market-data capture and replay, and simulated execution.
-
-<a href="https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/img/live_book.png"><img src="https://raw.githubusercontent.com/Harsh-ryUk/OptiTrade-Engine/main/docs/img/live_book.png" width="320" alt="OptiTrade terminal showing Coinbase BTC-USD bids and asks"></a>
-
-[Live viewer](https://github.com/Harsh-ryUk/OptiTrade-Engine#run-the-live-viewer) · [Latency methodology](https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/LIVE_LATENCY.md) · [Nasdaq replay](https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/NASDAQ_RERUN.md)
 
 ---
 
-## Skills
+### 🛣️ [RoadSense India](https://github.com/Harsh-ryUk/RoadSense-India) · Applied computer vision
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="24" height="24" alt="Python" title="Python">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pytorch/pytorch-original.svg" width="24" height="24" alt="PyTorch" title="PyTorch">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/fastapi/fastapi-original.svg" width="24" height="24" alt="FastAPI" title="FastAPI">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" title="TypeScript">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg" width="24" height="24" alt="Docker" title="Docker">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/cplusplus/cplusplus-original.svg" width="24" height="24" alt="C++" title="C++">
+RoadSense detects and tracks road users and maps drivable areas in Indian road footage.
+
+<p align="center">
+  <a href="https://github.com/Harsh-ryUk/RoadSense-India/blob/main/assets/demo/preview.jpg"><img src="https://raw.githubusercontent.com/Harsh-ryUk/RoadSense-India/main/assets/demo/preview.jpg" width="320" alt="RoadSense India demo showing drivable-area segmentation and tracked road users"></a>
 </p>
 
-- **AI research** — held-out evaluation, reproducible experiments, baseline comparisons, error analysis, multilingual LLM evaluation, and few-shot learning.
-- **ML engineering** — Python, PyTorch, Hugging Face Transformers, scikit-learn, and OpenCV. Transformer fine-tuning, token classification, YOLOv8, SegFormer, and model profiling.
-- **Agentic systems** — LangGraph, retrieval-augmented generation (RAG), tool orchestration, policy gates, human approvals, and telemetry-based verification.
-- **Forward-deployed engineering** — FastAPI, Next.js, TypeScript, PostgreSQL, Docker Compose, and GitHub Actions. API integration, operator dashboards, and release acceptance testing.
-- **Systems and observability** — C++20, CMake, OpenTelemetry, Prometheus, Loki, and Tempo. Protocol decoding, replay, profiling, and tail-latency optimization.
-- **Data and analytics** — SQL, Python, exploratory analysis, and BI dashboards with Power BI and Tableau.
+> **79.87% → 92.26%** drivable-area IoU on 204 IDD Lite validation images after fine-tuning SegFormer-B0. In a separate T4 video test with an earlier checkpoint, throughput rose from **6.95 to 11.05 FPS** and p95 latency fell from **207.14 to 132.35 ms**.
+
+[Recorded demo](https://github.com/Harsh-ryUk/RoadSense-India#see-it-in-action) · [Validation](https://github.com/Harsh-ryUk/RoadSense-India/tree/main/benchmarks/idd_lite_finetuned_20261004) · [Video benchmark](https://github.com/Harsh-ryUk/RoadSense-India/tree/main/benchmarks/colab_t4_video_20261001)
+
+
+---
+
+### 📈 [OptiTrade](https://github.com/Harsh-ryUk/OptiTrade-Engine) · Low-latency systems
+
+This C++20 engine builds full-depth order books from live Coinbase data and replays Nasdaq trading sessions.
+
+<p align="center">
+  <a href="https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/img/live_book.png"><img src="https://raw.githubusercontent.com/Harsh-ryUk/OptiTrade-Engine/main/docs/img/live_book.png" width="320" alt="OptiTrade terminal showing Coinbase BTC-USD bids and asks"></a>
+</p>
+
+> **25.33 → 10.29 µs** local p99 latency for Coinbase batch parsing and book updates on Apple M5, down **59.4%**. A warm Nasdaq replay reached **13.79 million messages/s** across 268.7 million messages, with zero capacity refusals or depth overflows for supported updates.
+
+[Live viewer](https://github.com/Harsh-ryUk/OptiTrade-Engine#run-the-live-viewer) · [Latency test](https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/LIVE_LATENCY.md) · [Nasdaq replay](https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/NASDAQ_RERUN.md)
+
+## Skills
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pytorch/pytorch-original.svg" width="30" height="30" alt="PyTorch" title="PyTorch">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/fastapi/fastapi-original.svg" width="30" height="30" alt="FastAPI" title="FastAPI">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/cplusplus/cplusplus-original.svg" width="30" height="30" alt="C++" title="C++">
+</p>
+
+**AI research**  
+Held-out evaluation, baseline comparisons, error analysis, multilingual LLM evaluation, few-shot learning
+
+**ML engineering**  
+Python, PyTorch, Hugging Face Transformers, scikit-learn, OpenCV, YOLOv8, SegFormer, fine-tuning and profiling
+
+**Agentic systems**  
+LangGraph, retrieval-augmented generation (RAG), tool orchestration, human approvals and recovery verification
+
+**Forward-deployed engineering**  
+FastAPI, Next.js, TypeScript, PostgreSQL, Docker Compose, GitHub Actions, API integration, operator dashboards and release testing
+
+**Systems and observability**  
+C++20, CMake, OpenTelemetry, Prometheus, Loki, Tempo, protocol decoding and tail-latency optimization
+
+**Data and analytics**  
+SQL, Python, exploratory analysis, Power BI and Tableau
 
 ## More projects
 
