@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="80" viewBox="0 0 600 80">
+  <title>ORBIT incident workflow</title>
+  <style>
+    .signal { stroke-dasharray: 10 100; animation: send 2.8s linear infinite; }
+    @keyframes send { to { stroke-dashoffset: -110; } }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+  </style>
+  <rect width="600" height="80" rx="15" fill="#101a32"/>
+  <g stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M102 40h56m119 0h53m122 0h55" stroke="#384b69"/>
+    <path class="signal" d="M102 40h56m119 0h53m122 0h55" stroke="#62e5cf"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#e1ebff">
+    <text x="55" y="48">Detect</text>
+    <text x="218" y="48">Diagnose</text>
+    <text x="391" y="48">Approve</text>
+    <text x="551" y="48">Verify</text>
+  </g>
+</svg>
