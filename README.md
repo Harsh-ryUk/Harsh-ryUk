@@ -19,6 +19,38 @@
 </div>
 
 ---
+
+## Featured Projects
+
+### [ORBIT](https://github.com/Harsh-ryUk/orbit) · Incident investigation and recovery
+
+ORBIT uses logs, metrics, traces, and deployment history to diagnose service incidents and verify recovery after policy-gated remediation.
+
+- **80% → 95% first-pass root-cause accuracy** across 100 previously unrun simulator faults.
+- **45/68 → 54/68 verified recoveries** among fixable simulator cases, with zero wrong, unauthorized, or duplicate actions across 54 dispatches in the updated run.
+
+[Evaluation report and replay instructions](https://github.com/Harsh-ryUk/orbit/blob/main/evaluation/reports/rca_transient_20261209/report.md)
+
+### [RoadSense India](https://github.com/Harsh-ryUk/RoadSense-India) · Computer vision for Indian roads
+
+A video workbench that combines road-user detection, drivable-area segmentation, multi-object tracking, and simulation rules.
+
+- **79.87% → 92.26% drivable-area IoU** on all 204 official IDD Lite validation images after fine-tuning SegFormer-B0.
+- **6.95 → 11.05 FPS (+59.1%)** and **207.14 → 132.35 ms p95 latency (−36.1%)** in a separate end-to-end Colab T4 video benchmark using an earlier checkpoint.
+
+[Recorded demo](https://github.com/Harsh-ryUk/RoadSense-India#see-it-in-action) · [Segmentation results](https://github.com/Harsh-ryUk/RoadSense-India/tree/main/benchmarks/idd_lite_finetuned_20261004) · [Video benchmark](https://github.com/Harsh-ryUk/RoadSense-India/tree/main/benchmarks/colab_t4_video_20261001)
+
+### [OptiTrade](https://github.com/Harsh-ryUk/OptiTrade-Engine) · C++20 market-data engine
+
+OptiTrade maintains full-depth order books and supports live Coinbase market data, Nasdaq ITCH replay, and simulated execution.
+
+- **25.33 → 10.29 µs p99 (−59.4%)** for local Coinbase batch parsing and order-book updates on Apple M5.
+- **13.79 million messages/s** in a warm replay of a **268.7 million-message** Nasdaq ITCH trading day on Apple M5, with zero capacity refusals or depth overflows for supported updates.
+
+[Live viewer demo](https://github.com/Harsh-ryUk/OptiTrade-Engine#run-the-live-viewer) · [Latency methodology](https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/LIVE_LATENCY.md) · [Nasdaq replay results](https://github.com/Harsh-ryUk/OptiTrade-Engine/blob/main/docs/NASDAQ_RERUN.md)
+
+---
+
 ### 🎯 What I Work On
 
 <div align="center">
@@ -91,33 +123,14 @@ through analytics, statistics, and experimentation.
   </sub>
 </div>
 
-### 🚀 Featured Work Highlights
+### More Projects
 
 <table align="center" width="100%">
 
 <!-- ================= ROW 1 ================= -->
 <tr>
 
-<td width="33%" align="center" valign="top">
-
-### 🚗 ADAS Vision Pipeline  
-**Real-Time Computer Vision**
-
-🛣️ Road damage & lane detection  
-⚡ **30+ FPS** inference  
-⏱️ **< 100ms** latency  
-
-**Tech Stack**  
-![YOLOv8](https://img.shields.io/badge/YOLOv8-blue)
-![U--Net](https://img.shields.io/badge/U--Net-purple)
-![PyTorch](https://img.shields.io/badge/PyTorch-red)
-![OpenCV](https://img.shields.io/badge/OpenCV-blue)
-
-[![Repo](https://img.shields.io/badge/VIEW_REPO-black?style=for-the-badge&logo=github)](https://github.com/Harsh-ryUk/Hybrid-Transformer-ADAS-India-Perspective)
-
-</td>
-
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 
 ### 🔐 PII Classification  
 **NLP • Transformers**
@@ -136,7 +149,7 @@ through analytics, statistics, and experimentation.
 
 </td>
 
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 
 ### 🧍 Facial Recognition  
 **Real-Time Vision System**
