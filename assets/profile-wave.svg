@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272" role="img" aria-labelledby="title">
+  <title id="title">Harsh Kumar · Mathematics &amp; Computing · IIT (ISM) Dhanbad</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#0b1224"/><stop offset="1" stop-color="#161e40"/>
+    </linearGradient>
+    <linearGradient id="waves">
+      <stop stop-color="#4eead4" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#4eead4" stop-opacity=".65"/>
+      <stop offset=".68" stop-color="#79bdff"/>
+      <stop offset="1" stop-color="#b69aff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#b9e7ff" opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="272" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="272" fill="url(#sky)"/>
+    <rect width="1120" height="272" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#waves)" stroke-width="1.5">
+    <path d="M 395 92 C 545 184 620 -80 762 90 S 985 295 1160 25"/>
+    <path d="M 395 97 C 545 189 620 -68 762 94 S 985 286 1160 31"/>
+    <path d="M 395 102 C 545 194 620 -56 762 98 S 985 277 1160 37"/>
+    <path d="M 395 107 C 545 199 620 -44 762 102 S 985 268 1160 43"/>
+    <path d="M 395 112 C 545 204 620 -32 762 106 S 985 259 1160 49"/>
+    <path d="M 395 117 C 545 209 620 -20 762 110 S 985 250 1160 55"/>
+    <path d="M 395 122 C 545 214 620 -8 762 114 S 985 241 1160 61"/>
+    <path d="M 395 127 C 545 219 620 4 762 118 S 985 232 1160 67"/>
+    <path d="M 395 132 C 545 224 620 16 762 122 S 985 223 1160 73"/>
+    <path d="M 395 137 C 545 229 620 28 762 126 S 985 214 1160 79"/>
+    <path d="M 395 142 C 545 234 620 40 762 130 S 985 205 1160 85"/>
+    <path d="M 395 147 C 545 239 620 52 762 134 S 985 196 1160 91"/>
+    <path d="M 395 152 C 545 244 620 64 762 138 S 985 187 1160 97"/>
+    <path d="M 395 157 C 545 249 620 76 762 142 S 985 178 1160 103"/>
+    <path d="M 395 162 C 545 254 620 88 762 146 S 985 169 1160 109"/>
+    <path d="M 395 167 C 545 259 620 100 762 150 S 985 160 1160 115"/>
+    <path d="M 395 172 C 545 264 620 112 762 154 S 985 151 1160 121"/>
+    <path d="M 395 177 C 545 269 620 124 762 158 S 985 142 1160 127"/>
+    <path d="M 395 182 C 545 274 620 136 762 162 S 985 133 1160 133"/>
+    <path d="M 395 187 C 545 279 620 148 762 166 S 985 124 1160 139"/>
+    <path d="M 395 192 C 545 284 620 160 762 170 S 985 115 1160 145"/>
+    <path d="M 395 197 C 545 289 620 172 762 174 S 985 106 1160 151"/>
+    <path d="M 395 202 C 545 294 620 184 762 178 S 985 97 1160 157"/>
+    <path d="M 395 207 C 545 299 620 196 762 182 S 985 88 1160 163"/>
+    <path d="M 395 212 C 545 304 620 208 762 186 S 985 79 1160 169"/>
+    <path d="M 395 217 C 545 309 620 220 762 190 S 985 70 1160 175"/>
+    <path d="M 395 222 C 545 314 620 232 762 194 S 985 61 1160 181"/>
+    <path d="M 395 227 C 545 319 620 244 762 198 S 985 52 1160 187"/>
+    <path d="M 395 232 C 545 324 620 256 762 202 S 985 43 1160 193"/>
+    <path d="M 395 237 C 545 329 620 268 762 206 S 985 34 1160 199"/>
+    <path d="M 395 242 C 545 334 620 280 762 210 S 985 25 1160 205"/>
+    <path d="M 395 247 C 545 339 620 292 762 214 S 985 16 1160 211"/>
+    <path d="M 395 252 C 545 344 620 304 762 218 S 985 7 1160 217"/>
+    <path d="M 395 257 C 545 349 620 316 762 222 S 985 -2 1160 223"/>
+    <path d="M 395 262 C 545 354 620 328 762 226 S 985 -11 1160 229"/>
+    <path d="M 395 267 C 545 359 620 340 762 230 S 985 -20 1160 235"/>
+    <path d="M 395 272 C 545 364 620 352 762 234 S 985 -29 1160 241"/>
+    <path d="M 395 277 C 545 369 620 364 762 238 S 985 -38 1160 247"/>
+    <path d="M 395 282 C 545 374 620 376 762 242 S 985 -47 1160 253"/>
+    <path d="M 395 287 C 545 379 620 388 762 246 S 985 -56 1160 259"/>
+    <path d="M 395 292 C 545 384 620 400 762 250 S 985 -65 1160 265"/>
+    </g>
+    <path d="M56 57h64" stroke="#66e8d7" stroke-width="6" stroke-linecap="round"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="50" y="151" font-size="84" font-weight="700" letter-spacing="-3" fill="#f6f9ff">Harsh Kumar</text>
+      <text x="55" y="207" font-size="26" fill="#b9d6eb">Mathematics &amp; Computing · IIT (ISM) Dhanbad</text>
+    </g>
+  </g>
+</svg>
